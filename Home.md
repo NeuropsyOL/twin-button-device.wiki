@@ -1,1 +1,1 @@
-![twin-button-device](https://user-images.githubusercontent.com/5929235/224762915-46523fae-e233-4341-9f0d-cc22cf2dc9e1.png)
+![twin-button-device](https://user-images.githubusercontent.com/5929235/224763260-787c6272-c90d-4c7a-ac0c-2a8d09b59367.png)
